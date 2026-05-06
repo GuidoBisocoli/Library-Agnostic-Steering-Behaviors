@@ -3,7 +3,7 @@
 https://github.com/user-attachments/assets/eb4078de-9dfa-4676-ab14-c1bd1a7aafe7
 
 # Usage
-- You only need SteeringBehaviors.h and .cpp, Vector2.h and Agent.h, add them to your project and use them
+- You only need SteeringBehaviors.h and .cpp, Vector2.h and Agent.h, you can add them to your project and use them
 - If you want to use it with SDL3 you can download all files and setup an SDL3 project
 - If you just want to execute it just go to Releases and download it
 
