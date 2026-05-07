@@ -1,6 +1,6 @@
 ## Steering Behaviors
 
-https://github.com/user-attachments/assets/eb4078de-9dfa-4676-ab14-c1bd1a7aafe7
+[SB](https://github.com/user-attachments/assets/eb4078de-9dfa-4676-ab14-c1bd1a7aafe7)
 
 # Usage
 - You only need SteeringBehaviors.h and .cpp, Vector2.h and Agent.h, you can add them to your project and use them
